@@ -66,22 +66,31 @@ export const skillGroups = [
   },
 ];
 
+
 export const experience = [
   {
     company: 'KASWEBTECH SOLUTIONS',
     role: 'Frontend Developer & Web Designer (Shopify & WordPress)',
     period: 'March 2025 – November 2026',
-    location: 'Ajit Singh Nagar, Mohali, Punjab',
+    location: 'Ajit Singh Nagar, Mohali',
     points: [
-      'Developed and customized Shopify storefronts.',
-      'Designed and developed WordPress websites.',
-      'Built responsive website layouts using HTML5, CSS3, JavaScript, and Bootstrap.',
-      'Converted provided reference designs and layouts into functional frontend interfaces.',
-      'Customized website themes, sections, templates, and components.',
-      'Worked on frontend development from scratch to final website implementation.',
-      'Ensured cross-device compatibility and responsive performance.',
-      'Worked on multiple client projects across different industries.',
-      'Collaborated on website development and production implementation.',
+      'Designed, developed, and maintained responsive websites and live production platforms.',
+      'Created and customized Shopify stores based on client requirements and business objectives.',
+      'Developed user-friendly website layouts and implemented responsive UI across desktop, tablet, and mobile devices.',
+      'Worked on WordPress website design, CMS customization, and frontend improvements.',
+      'Collaborated with team members to implement website updates and deliver projects efficiently.',
+    ],
+  },
+  {
+    company: 'CLOUD WEB SOLUTIONS',
+    role: 'Web Designer',
+    period: 'March 2024 – March 2025',
+    location: 'Ajit Singh Nagar, Mohali',
+    points: [
+      'Designed and developed responsive websites using HTML5, CSS3, Bootstrap, and jQuery.',
+      'Converted design concepts and layouts into functional, user-friendly web interfaces.',
+      'Implemented mobile-friendly designs and ensured consistent layouts across different screen sizes.',
     ],
   },
 ];
+
