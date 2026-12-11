@@ -1,3 +1,4 @@
+
 # Mohit Yadav – Portfolio
 
 React + Vite + Lucide icons, plain CSS. No other dependencies.
@@ -42,3 +43,4 @@ The form is not connected to any backend until you configure one, and it says so
 
 - **Vercel:** import the repo; settings are picked up from `vercel.json`.
 - **Netlify:** import the repo; settings are in `netlify.toml`.
+
