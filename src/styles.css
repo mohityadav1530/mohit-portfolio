@@ -564,7 +564,11 @@ p {
   position: relative;
   padding-left: 32px;
 }
-
+.timeline {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
 .timeline::before {
   content: '';
   position: absolute;
